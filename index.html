@@ -523,7 +523,7 @@ body.is-plain .tabs{display:none}
           <tr><td class="c"><span class="code EDU">EDU</span></td><td class="d">Spring 2027</td><td><span class="e">MSIS completion (expected)</span><span class="w">UNC Chapel Hill</span></td></tr>
           <tr class="now"><td class="c"><span class="code RES">RES</span></td><td class="d">Nov 2026</td><td><span class="e">Podium, AMIA 2026 Annual Symposium</span><span class="w">Dallas, TX</span></td></tr>
           <tr><td class="c"><span class="code RES">RES</span></td><td class="d">Aug 2026</td><td><span class="e">Poster, IFLA WLIC 2026</span><span class="w">IFLA World Library and Information Congress</span></td></tr>
-          <tr><td class="c"><span class="code SVC">SVC</span></td><td class="d">Jul 2026</td><td><span class="e">Reviewer, AMIA Informatics Year-in-Review</span><span class="tag">ONGOING</span><span class="w">Visual Analytics Working Group</span></td></tr>
+          <tr><td class="c"><span class="code SVC">SVC</span></td><td class="d">Jul to Nov 2026</td><td><span class="e">Reviewer, AMIA Informatics Year-in-Review</span><span class="w">Visual Analytics Working Group</span></td></tr>
           <tr><td class="c"><span class="code RES">RES</span></td><td class="d">Spring 2026</td><td><span class="e">Independent study: oncology discharge notes</span><span class="w">iCDCU Lab, UNC</span></td></tr>
           <tr><td class="c"><span class="code TCH">TCH</span></td><td class="d">Spring 2026</td><td><span class="e">Graduate Teaching Assistant, DATA 120</span><span class="tag">ONGOING</span><span class="w">UNC Chapel Hill</span></td></tr>
           <tr><td class="c"><span class="code TCH">TCH</span></td><td class="d">Mar 2026</td><td><span class="e">Guest lecture: AI basics and ethical AI in the classroom</span><span class="w">Bull City Schools, Durham, NC</span></td></tr>
@@ -719,8 +719,8 @@ body.is-plain .tabs{display:none}
   var WORKS=[
     {k:'Poster',d:'2027',t:'Human-Centered Evaluation of LLM-Generated Clinical Note Summaries: Rapid Review',v:'<b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2027 Amplify Informatics Summit. Poster abstract.',s:'Under review'},
     {k:'Paper',d:'2027',t:'Training Small Language Models for Patient-Friendly Hospital Course Summarization: Supervised Fine-Tuning and On-Policy Distillation on MIMIC-IV-Ext-BHC',v:'Ramesh, A., <b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2027 Amplify Informatics Summit. Full paper.',s:'Under review'},
-    {k:'Talk',d:'Nov 2026',t:'AI-based Text Summarization and Pilot Evaluation of Oncology Discharge Notes using MIMIC-IV-Ext-BHC',v:'Ramesh, A., Nguyen, O., <b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2026 Annual Symposium, Dallas.',s:'Accepted'},
-    {k:'Poster',d:'Aug 2026',t:'Bridging the AI Divide: A Collaborative Framework for Critical AI Literacy in Public Libraries',v:'<b>Kim, M.</b>, &amp; Kruger, S. IFLA WLIC 2026.',s:'Accepted'}
+    {k:'Talk',d:'Nov 2026',t:'AI-based Text Summarization and Pilot Evaluation of Oncology Discharge Notes using MIMIC-IV-Ext-BHC',v:'Ramesh, A., Nguyen, O., <b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2026 Annual Symposium, Dallas. Co-presented with A. Ramesh.',s:'Presented'},
+    {k:'Poster',d:'Aug 2026',t:'Bridging the AI Divide: A Collaborative Framework for Critical AI Literacy in Public Libraries',v:'<b>Kim, M.</b>, &amp; Kruger, S. IFLA WLIC 2026. Co-presented with S. Kruger.',s:'Presented'}
   ];
   var rows=document.getElementById('rows'), fb=[].slice.call(document.querySelectorAll('#filt button'));
   var KIND={Talk:'Podium talk',Paper:'Full paper',Poster:'Poster',App:'App'};
@@ -729,7 +729,7 @@ body.is-plain .tabs{display:none}
     var list=WORKS.filter(function(w){return on.indexOf(w.k)>=0});
     rows.innerHTML=list.length
       ? '<ul class="pubs">'+list.map(function(w){
-          return '<li><span class="kind">'+w.d+' · '+KIND[w.k]+' · <span class="st '+(w.s==='Accepted'?'ok':'wait')+'">'+w.s+'</span></span><span class="t">'+w.t+'</span><span class="v">'+w.v+'</span></li>';
+          return '<li><span class="kind">'+w.d+' · '+KIND[w.k]+' · <span class="st '+((w.s==='Accepted'||w.s==='Presented')?'ok':'wait')+'">'+w.s+'</span></span><span class="t">'+w.t+'</span><span class="v">'+w.v+'</span></li>';
         }).join('')+'</ul>'
       : '<p style="margin:0;color:var(--muted)">Nothing selected. Check a type above to see items.</p>';
   }
