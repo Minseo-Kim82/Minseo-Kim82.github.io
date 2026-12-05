@@ -521,8 +521,9 @@ body.is-plain .tabs{display:none}
         <tbody>
           <tr class="next"><td class="c"><span class="code EDU">EDU</span></td><td class="d">Next</td><td><span class="e">PhD in Information Science</span><span class="w">Seeking</span></td></tr>
           <tr><td class="c"><span class="code EDU">EDU</span></td><td class="d">Spring 2027</td><td><span class="e">MSIS completion (expected)</span><span class="w">UNC Chapel Hill</span></td></tr>
-          <tr class="now"><td class="c"><span class="code RES">RES</span></td><td class="d">Nov 2026</td><td><span class="e">Podium, AMIA 2026 Annual Symposium</span><span class="w">Dallas, TX</span></td></tr>
-          <tr><td class="c"><span class="code RES">RES</span></td><td class="d">Aug 2026</td><td><span class="e">Poster, IFLA WLIC 2026</span><span class="w">IFLA World Library and Information Congress</span></td></tr>
+          <tr><td class="c"><span class="code RES">RES</span></td><td class="d">Apr 2027</td><td><span class="e">Poster presentation and full paper (accepted), AMIA 2027 Amplify Informatics Summit</span><span class="w">Atlanta, GA</span></td></tr>
+          <tr class="now"><td class="c"><span class="code RES">RES</span></td><td class="d">Nov 2026</td><td><span class="e">Podium presentation, AMIA 2026 Annual Symposium</span><span class="w">Dallas, TX</span></td></tr>
+          <tr><td class="c"><span class="code RES">RES</span></td><td class="d">Aug 2026</td><td><span class="e">Poster presentation, IFLA WLIC 2026</span><span class="w">IFLA World Library and Information Congress</span></td></tr>
           <tr><td class="c"><span class="code SVC">SVC</span></td><td class="d">Jul to Nov 2026</td><td><span class="e">Reviewer, AMIA Informatics Year-in-Review</span><span class="w">Visual Analytics Working Group</span></td></tr>
           <tr><td class="c"><span class="code RES">RES</span></td><td class="d">Spring 2026</td><td><span class="e">Independent study: oncology discharge notes</span><span class="w">iCDCU Lab, UNC</span></td></tr>
           <tr><td class="c"><span class="code TCH">TCH</span></td><td class="d">Spring 2026</td><td><span class="e">Graduate Teaching Assistant, DATA 120</span><span class="tag">ONGOING</span><span class="w">UNC Chapel Hill</span></td></tr>
@@ -719,11 +720,11 @@ body.is-plain .tabs{display:none}
   var WORKS=[
     {k:'Poster',d:'Apr 2027',t:'Human-Centered Evaluation of LLM-Generated Clinical Note Summaries: Rapid Review',v:'<b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2027 Amplify Informatics Summit, Atlanta. Presenting author.',s:'Accepted'},
     {k:'Paper',d:'Apr 2027',t:'Training Small Language Models for Patient-Friendly Hospital Course Summarization: Supervised Fine-Tuning and On-Policy Distillation on MIMIC-IV-Ext-BHC',v:'Ramesh, A., <b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA Joint Summits on Translational Science Proceedings. Full paper at the AMIA 2027 Amplify Informatics Summit, Atlanta.',s:'Accepted'},
-    {k:'Talk',d:'Nov 2026',t:'AI-based Text Summarization and Pilot Evaluation of Oncology Discharge Notes using MIMIC-IV-Ext-BHC',v:'Ramesh, A., Nguyen, O., <b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2026 Annual Symposium, Dallas. Co-presented with A. Ramesh.',s:'Presented'},
-    {k:'Poster',d:'Aug 2026',t:'Bridging the AI Divide: A Collaborative Framework for Critical AI Literacy in Public Libraries',v:'<b>Kim, M.</b>, &amp; Kruger, S. IFLA WLIC 2026. Co-presented with S. Kruger.',s:'Presented'}
+    {k:'Talk',d:'Nov 2026',t:'AI-based Text Summarization and Pilot Evaluation of Oncology Discharge Notes using MIMIC-IV-Ext-BHC',v:'Ramesh, A., Nguyen, O., <b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2026 Annual Symposium, Dallas. Co-presenter: A. Ramesh.',s:'Presented'},
+    {k:'Poster',d:'Aug 2026',t:'Bridging the AI Divide: A Collaborative Framework for Critical AI Literacy in Public Libraries',v:'<b>Kim, M.</b>, &amp; Kruger, S. IFLA WLIC 2026. Co-presenter: S. Kruger.',s:'Presented'}
   ];
   var rows=document.getElementById('rows'), fb=[].slice.call(document.querySelectorAll('#filt button'));
-  var KIND={Talk:'Podium talk',Paper:'Full paper',Poster:'Poster',App:'App'};
+  var KIND={Talk:'Podium presentation',Paper:'Full paper',Poster:'Poster presentation',App:'App'};
   function show(){
     var on=fb.filter(function(b){return b.getAttribute('aria-pressed')==='true'}).map(function(b){return b.dataset.f});
     var list=WORKS.filter(function(w){return on.indexOf(w.k)>=0});
