@@ -274,6 +274,7 @@ mark.hl{background:var(--marker)}
 .pubs .t{display:block;font-weight:600;line-height:1.35;margin-top:1px}
 .pubs .v{display:block;font-size:.86rem;color:var(--muted);margin-top:2px}
 .pubs .v b{color:var(--ink);font-weight:600}
+.pubs .v a{color:var(--form);text-underline-offset:2px}
 
 .sig{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
 .sig > div{min-width:0}
@@ -494,7 +495,7 @@ body.is-plain .tabs{display:none}
       </div>
     </div>
 
-    <div class="foot"><span>MK-01 REV 10/2026</span><a class="pf-link" href="#plain" data-go="plain">Patient-friendly version: plain text &rarr;</a></div>
+    <div class="foot"><span>MK-01 REV 12/2026</span><a class="pf-link" href="#plain" data-go="plain">Patient-friendly version: plain text &rarr;</a></div>
   </section>
 
   <!-- 2. HISTORY -->
@@ -723,7 +724,7 @@ body.is-plain .tabs{display:none}
     {k:'Poster',d:'Apr 2027',t:'Human-Centered Evaluation of LLM-Generated Clinical Note Summaries: Rapid Review',v:'<b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2027 Amplify Informatics Summit, Atlanta. Presenting author.',s:'Accepted'},
     {k:'Paper',d:'Apr 2027',t:'Training Small Language Models for Patient-Friendly Hospital Course Summarization: Supervised Fine-Tuning and On-Policy Distillation on MIMIC-IV-Ext-BHC',v:'Ramesh, A., <b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA Joint Summits on Translational Science Proceedings. Full paper at the AMIA 2027 Amplify Informatics Summit, Atlanta.',s:'Accepted'},
     {k:'Talk',d:'Nov 2026',t:'AI-based Text Summarization and Pilot Evaluation of Oncology Discharge Notes using MIMIC-IV-Ext-BHC',v:'Ramesh, A., Nguyen, O., <b>Kim, M.</b>, &amp; Wu, D.T.Y. AMIA 2026 Annual Symposium, Dallas. Co-presenter: A. Ramesh.',s:'Presented'},
-    {k:'Poster',d:'Aug 2026',t:'Bridging the AI Divide: A Collaborative Framework for Critical AI Literacy in Public Libraries',v:'<b>Kim, M.</b>, &amp; Kruger, S. IFLA WLIC 2026. Co-presenter: S. Kruger.',s:'Presented'}
+    {k:'Poster',d:'Aug 2026',t:'Bridging the AI Divide: A Collaborative Framework for Critical AI Literacy in Public Libraries',v:'<b>Kim, M.</b>, &amp; Kruger, S. IFLA WLIC 2026. Co-presenter: S. Kruger. <a href="https://repository.ifla.org/items/b4e7d31e-c6fb-400d-a12d-4bbde1d0f5fa" target="_blank" rel="noopener">IFLA Repository &#8599;</a><br><i>Featured in <a href="https://www.infodocket.com/2026/10/19/bridging-the-ai-divide-a-collaborative-framework-for-critical-ai-literacy-in-public-libraries-conference-poster/" target="_blank" rel="noopener">infoDOCKET, Library Journal &#8599;</a> (Oct 2026).</i>',s:'Presented'}
   ];
   var rows=document.getElementById('rows'), fb=[].slice.call(document.querySelectorAll('#filt button'));
   var KIND={Talk:'Podium presentation',Paper:'Full paper',Poster:'Poster presentation',App:'App'};
