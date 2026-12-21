@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://minseo-kim82.github.io/sitemap.xml
